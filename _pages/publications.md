@@ -32,7 +32,7 @@ author_profile: true
  
 Preprints
 ======
-* [Generalized Nehari manifold optimization for high-index saddle points with applications to indefinite elliptic problems](https://arxiv.org/abs/?) (with Zhaoxing Chen, Ziqing Xie and Wenfan Yi), submitted
+* [Generalized Nehari manifold optimization for high-index saddle points with applications to indefinite elliptic problems](https://arxiv.org/abs/2612.14746) (with Zhaoxing Chen, Ziqing Xie and Wenfan Yi), submitted, [arXiv:2612.14746](https://arxiv.org/abs/2612.14746)
 * [Computing excited states of dipolar Bose--Einstein condensates by constrained gentlest ascent dynamics](https://arxiv.org/abs/2610.27878) (with Fu Zheng and Xu Qian), submitted, [arXiv:2610.27878](https://arxiv.org/abs/2610.27878)
 * [Second-order flows for approaching stationary points via the SAV-E approach](https://arxiv.org/abs/2610.19884) (with Haifan Chen, Ziqing Xie, and Yifang Yuan), submitted, [arXiv:2610.19884](https://arxiv.org/abs/2610.19884)
 * [Analysis of gradient flow for computing defocusing action ground states of rotating nonlinear Schrödinger equations](https://arxiv.org/abs/2605.04485) (with Tingfeng Wang, Yongjun Yuan, and Xiaofei Zhao), submitted, [arXiv:2605.04485](https://arxiv.org/abs/2605.04485)
