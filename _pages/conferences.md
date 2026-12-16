@@ -9,8 +9,8 @@ author_profile: true
 
 Conferences to Attend
 ------
-
-* [第五届计算能源科学国际研讨会](https://mp.weixin.qq.com/s/gVqQyGHPl94O0uYmbFgJsA), 厦门, 2026年10月30日至11月2日
+- [11th International Congress on Industrial and Applied Mathematics (ICIAM2027)](https://www.iciam2027.org/), The Hague, Netherlands, July 12--16, 2027
+- Workshop on Rare Events and Stochastic Control, Hunan Normal University, Changsha, December 20--22, 2026
 
 
 
@@ -21,6 +21,10 @@ Conferences to Attend
 
 Recent Talks
 ------
+- 2026年湖南省计算数学应用软件学会学术年会, 娄底, 2026年11月13日--15日 (大会报告) [[News](https://www.huhst.edu.cn/info/1291/189305.htm)]
+- School of Mathematics and Statistics, Guangxi Normal University, Guilin, November 7, 2026
+- School of Mathematics, Guangxi University, Nanning, November 6, 2026 [[Abstract](https://gxamc.gxu.edu.cn/info/1009/1632.htm)]
+- [The 5th International Symposium on Computational Energy Science (COMPES 2026)](https://mp.weixin.qq.com/s/gVqQyGHPl94O0uYmbFgJsA), Xiamen, Oetober 30 -- November 2, 2026 (Minisymposium Talk)
 - [Peking University Chongqing Research Institute of Big Data](https://cqbdri.pku.edu.cn/), Chongqing, September 16, 2026
 - [2026 National Quantum Frontier Academic Symposium](https://mp.weixin.qq.com/s/jd6VpdSZyET1FAjuR7s2SQ), Chengdu, July 24 -- 26, 2026
 - [Workshop on Isogeometric Analysis and Finite Element Methods](https://tianyuanmc.jlu.edu.cn/index.htm), Jilin University, Changchun, July 23 -- 25, 2026
@@ -47,7 +51,7 @@ Recent Talks
 
 Conference/Workshop Organization
 ------
-
+- **Co-organizer**, 开元计算数学青年论坛, 长沙, 2026年12月12日--13日
 - **Minisymposium Co-organizer** (with [Prof Guozhi Dong](https://faculty.csu.edu.cn/dongguozhi/en)), **TM35：变分问题的计算建模、算法及应用**, [The 24th Annual Meeting of China Society for lndustrial and Applied Mathematics (CSIAM2026)](https://meeting.csiam.org.cn/#/2026/), Lanzhou,
 October 8--11, 2026
 - **Co-organizer** (with [Prof Weizhu Bao](https://blog.nus.edu.sg/matbwz/)), [Workshop on Modeling and Simulation for Materials Science](https://sites.google.com/view/workshop-8-jun-2023-nus), National University of Singapore, Singapore, June 8, 2023
