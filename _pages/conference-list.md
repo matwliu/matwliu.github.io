@@ -25,6 +25,7 @@ Conferences Attended
 
 
 * **2025--present:**
+  - **Co-organizer**, 开元计算数学青年论坛, 长沙, 2026年12月12日--13日
   - **Plenary Speaker**, 2026年湖南省计算数学应用软件学会学术年会, 娄底, 2026年11月13日--15日, [[News](https://www.huhst.edu.cn/info/1291/189305.htm)]
   - **Invited Academic Presentation**, School of Mathematics and Statistics, Guangxi Normal University, Guilin, November 7, 2026
   - **Invited Academic Presentation**, School of Mathematics, Guangxi University, Nanning, November 6, 2026 [[Abstract](https://gxamc.gxu.edu.cn/info/1009/1632.htm)]
