@@ -32,6 +32,7 @@ author_profile: true
  
 Preprints
 ======
+* [Numerical analysis of Crank--Nicolson-type schemes for the dissipative rotating Gross--Pitaevskii equation](https://arxiv.org/abs/2612.18386) (with Xueqing Teng and Xu Qian), submitted, [arXiv:2612.18386](https://arxiv.org/abs/2612.18386)
 * [Generalized Nehari manifold optimization for high-index saddle points with applications to indefinite elliptic problems](https://arxiv.org/abs/2612.14746) (with Zhaoxing Chen, Ziqing Xie and Wenfan Yi), submitted, [arXiv:2612.14746](https://arxiv.org/abs/2612.14746)
 * [Computing excited states of dipolar Bose--Einstein condensates by constrained gentlest ascent dynamics](https://arxiv.org/abs/2610.27878) (with Fu Zheng and Xu Qian), submitted, [arXiv:2610.27878](https://arxiv.org/abs/2610.27878)
 * [Second-order flows for approaching stationary points via the SAV-E approach](https://arxiv.org/abs/2610.19884) (with Haifan Chen, Ziqing Xie, and Yifang Yuan), submitted, [arXiv:2610.19884](https://arxiv.org/abs/2610.19884)
