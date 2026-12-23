@@ -37,7 +37,6 @@ Preprints
 * [Computing excited states of dipolar Bose--Einstein condensates by constrained gentlest ascent dynamics](https://arxiv.org/abs/2610.27878) (with Fu Zheng and Xu Qian), submitted, [arXiv:2610.27878](https://arxiv.org/abs/2610.27878)
 * [Second-order flows for approaching stationary points via the SAV-E approach](https://arxiv.org/abs/2610.19884) (with Haifan Chen, Ziqing Xie, and Yifang Yuan), submitted, [arXiv:2610.19884](https://arxiv.org/abs/2610.19884)
 * [Analysis of gradient flow for computing defocusing action ground states of rotating nonlinear Schrödinger equations](https://arxiv.org/abs/2605.04485) (with Tingfeng Wang, Yongjun Yuan, and Xiaofei Zhao), submitted, [arXiv:2605.04485](https://arxiv.org/abs/2605.04485)
-* [Ground-state solution of quantum droplets in Bose-Bose mixtures](https://arxiv.org/abs/2604.00889) (with Limin Xu), submitted, [arXiv:2604.00889](https://arxiv.org/abs/2604.00889)
 * [Convergence analysis of $L^{p+1}$-normalized gradient flow for action ground state of nonlinear Schrödinger equation](https://arxiv.org/abs/2602.20820) (with Tingfeng Wang and Xiaofei Zhao), submitted, [arXiv:2602.20820](https://arxiv.org/abs/2602.20820)
 
 
@@ -48,6 +47,9 @@ Preprints
 
 Accepted
 ======
+* **Wei Liu** and Limin Xu*,
+  Ground-state solution of quantum droplets in Bose-Bose mixtures,
+  _**Communications in Mathematical Sciences**_, accepted, Dec 2026 ([arXiv:2604.00889](https://arxiv.org/abs/2604.00889))
 * Zhaoxing Chen, **Wei Liu***, Ziqing Xie, and Wenfan Yi,
   Accelerated Nehari manifold optimization methods for computing ground state solutions of coupled elliptic systems,
   _**Communications in Computational Physics**_, accepted, Sep 2026 ([arXiv:2603.20859](https://arxiv.org/abs/2603.20859))
