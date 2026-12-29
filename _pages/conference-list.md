@@ -33,7 +33,7 @@ Conferences Attended
   - 2026春城计算数学青年论坛, 昆明, 2026年10月30日--11月2日
   - [The 24th Annual Meeting of China Society for lndustrial and Applied Mathematics (CSIAM2026)](https://meeting.csiam.org.cn/#/2026/), Lanzhou,
 October 8--11, 2026
-    - **Minisymposium Co-organizer** (with [Prof Guozhi Dong](https://faculty.csu.edu.cn/dongguozhi/en)), TM35：变分问题的计算建模、算法及应用
+    - **Minisymposium Co-organizer** (with [Prof Guozhi Dong](https://faculty.csu.edu.cn/dongguozhi/en) and [Prof Ziqing Xie](https://mc.hunnu.edu.cn/info/1665/4995.htm)), TM35：变分问题的计算建模、算法及应用
   - **Invited Academic Presentation**, [Peking University Chongqing Research Institute of Big Data](https://cqbdri.pku.edu.cn/), Chongqing, September 16, 2026
   - **Minisymposium Speaker**, [2026 National Quantum Frontier Academic Symposium](https://mp.weixin.qq.com/s/jd6VpdSZyET1FAjuR7s2SQ), Chengdu, July 24 -- 26, 2026
   - **Invited Speaker**, [Workshop on Isogeometric Analysis and Finite Element Methods](https://tianyuanmc.jlu.edu.cn/index.htm), Jilin University, Changchun, July 23 -- 25, 2026
